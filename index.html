@@ -4,17 +4,33 @@
 <title>基于 R 的计算基因组学 · 计算基因组学</title>
 <meta name="description" content="中文译者序、前言和部分章节，附英文原书。">
 <link rel="icon" href="book.webp"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="study.css"><script defer src="study.js"></script>
+<style id="opening-layout">
+.opening{color:var(--kb-ink,var(--ink));min-width:0}
+.opening>*{min-width:0}
+.opening .emblem{display:block;height:auto;max-width:100%;width:108px;object-fit:contain;margin:0}
+body .opening h1{font:600 clamp(31px,3vw,44px)/1.35 "Lantinghei SC","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:-.025em;color:inherit;text-wrap:balance;margin:0;padding:0}
+.opening h1 em{font-style:normal;color:var(--kb-link,var(--blue))}
+body .opening :is(.kb-lead,.lead){color:var(--kb-muted,var(--muted));font:400 17px/1.8 "PingFang SC",system-ui,sans-serif;max-width:40em;letter-spacing:0;margin:12px 0 0;text-wrap:pretty}
+body .opening :is(.links,.kb-actions){display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin:10px 0 0}
+body .opening :is(.links,.kb-actions)>*{font-size:15px;min-height:44px}
+body .opening :is(.links .primary,.kb-actions .kb-go){background:none;color:var(--kb-link,var(--blue));border-radius:0;font-weight:550;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#7398c7;padding:0}
+.opening :is(.primary,.kb-go):hover{text-decoration-thickness:2px}
+@media(max-width:720px){body .opening h1{font-size:clamp(25px,7.1vw,32px);line-height:1.42}body .opening :is(.kb-lead,.lead){font-size:16px;line-height:1.75;margin-top:9px}body .opening :is(.links,.kb-actions){margin-top:5px;gap:0 16px}body .opening :is(.links,.kb-actions)>*{font-size:14px}}
+
+.volume{display:grid;grid-template-columns:44% minmax(0,1fr);gap:55px;padding:48px 0;align-items:center}
+.volume .opening{border-block:3px double var(--blue);background:var(--wash);padding:30px 16px 21px;text-align:center}.volume .kicker{font:italic 17px/1.6 Georgia,serif;color:var(--blue);margin-bottom:11px}
+.volume .opening h1{font-size:39px;letter-spacing:.04em;font-weight:600;font-family:"Songti SC","Noto Serif CJK SC",serif}.volume .emblem{margin:24px auto 10px;width:171px}.volume .links{justify-content:center}
+.volume #try{display:block;border-top:0;padding:0}.volume #try .intro{margin-bottom:23px}#try article a{display:inline-flex;min-height:44px;align-items:center}#try article h3{font-size:24px}
+@media(max-width:760px){.volume{padding:20px 0 28px;display:block}.volume .opening{padding:18px 12px 7px;text-align:left;display:grid;grid-template-columns:1fr 76px;column-gap:4px}.volume .emblem{grid-area:2/2;align-self:center;width:75px;margin:0}.volume .kicker,.volume .links{grid-column:1/-1}.volume .links{justify-content:flex-start}.volume .opening h1{font-size:clamp(22px,6.8vw,29px)}.volume #try{margin-top:22px}.volume #try .intro{margin-bottom:8px}#try .intro h2,#try article h3{font-size:21px}#try .tabs{margin-bottom:14px}}
+#switch button{min-width:44px}</style>
 </head><body id="top">
 <a class="skip" href="#try">跳到正文</a>
 <header id="container"><a class="brand" href="index.html" >计算基因组学</a>
 <nav id="navbar" aria-label="主导航"><a href="#preface" id="more">译者序</a><a href="https://github.com/fei0810/compgenomr_cn" id="forkme_banner">GitHub ↗</a></nav></header>
 <main id="main_content_wrap">
-<section class="hero" id="main_content"><p class="kicker">Computational Genomics with R</p><img alt="" src="book.webp" width="355" height="316">
-<h1 id="基于-r-的计算基因组学">基于 R 的<br><mark>计算基因组学</mark></h1>
-<p class="lead">学过一点 R，怎样开始读基因组数据？这里收录了中文译者序、前言和前两章的部分内容。你可以先读生物学背景，也可以直接从 R 的数据结构入手。</p>
-<div class="links" id="downloads"><a class="primary" href="#try">选一节试读 ↓</a><a href="https://compgenomr.github.io/book/">读英文原书 ↗</a></div></section>
-<section id="try" class="block split book"><div class="intro"><h2>从哪里开始读？</h2><p>这里按中文译本已经公开的内容导读。后续章节请直接查阅英文原书。</p><p class="tiny"><a href="https://compgenomr.kaopubear.top">中文译本目录 ↗</a></p></div>
-<div><div role="group" id="switch" class="tabs" hidden aria-label="选择章节"><button id="part0" aria-controls="p0" aria-pressed="true">读书前</button><button id="part1" aria-controls="p1" aria-pressed="false">学背景</button><button id="part2" aria-controls="p2" aria-pressed="false">练 R</button></div><article id="p0"><h3>从前言开始</h3><p>先看看这本书是写给谁的，再决定先补基因组学背景，还是直接练 R。</p><a href="https://compgenomr.kaopubear.top/00">打开中文前言 ↗</a></article><article id="p1"><h3>第一章 · 基因组学简介</h3><p>从基因、DNA 和中心法则读起，弄清楚数据背后对应哪些生物学概念。</p><a href="https://compgenomr.kaopubear.top/01">阅读第一章 ↗</a></article><article id="p2"><h3>第二章 · 基于基因组数据的 R 介绍</h3><p>先看基因组数据分析步骤，再回到 R 中的计算和数据结构。</p><a href="https://compgenomr.kaopubear.top/02">阅读第二章 ↗</a></article></div></section>
+<div class="volume"><section class="opening" id="main_content"><p class="kicker">Computational Genomics with R</p><h1 id="基于-r-的计算基因组学">基于 R 的<br>计算基因组学</h1><img class="emblem" alt="" src="book.webp" width="355" height="316"><div class="links" id="downloads"><a class="primary" href="#try">选一节试读</a><a href="https://compgenomr.github.io/book/">读英文原书 ↗</a></div></section>
+<section id="try" class="block split book"><div class="intro"><h2>从哪里开始读？</h2><p>中文译本收录了译者序、前言和前两章的部分内容。后续章节可查阅英文原书。</p><p class="tiny"><a href="https://compgenomr.kaopubear.top">中文译本目录 ↗</a></p></div>
+<div><div role="group" id="switch" class="tabs" hidden aria-label="选择章节"><button id="part0" aria-controls="p0" aria-pressed="true">读书前</button><button id="part1" aria-controls="p1" aria-pressed="false">学背景</button><button id="part2" aria-controls="p2" aria-pressed="false">练 R</button></div><article id="p0"><h3>从前言开始</h3><p>先看看这本书是写给谁的，再决定先补基因组学背景，还是直接练 R。</p><a href="https://compgenomr.kaopubear.top/00">打开中文前言 ↗</a></article><article id="p1"><h3>第一章 · 基因组学简介</h3><p>从基因、DNA 和中心法则读起，弄清楚数据背后对应哪些生物学概念。</p><a href="https://compgenomr.kaopubear.top/01">阅读第一章 ↗</a></article><article id="p2"><h3>第二章 · 基于基因组数据的 R 介绍</h3><p>先看基因组数据分析步骤，再回到 R 中的计算和数据结构。</p><a href="https://compgenomr.kaopubear.top/02">阅读第二章 ↗</a></article></div></section></div>
 <section class="block split" id="preface"><div class="intro"><h2 id="中文译者序">中文译者序</h2><p class="tiny">2020 年 7 月</p></div>
 <div><p>我第一次读到这本书是在 2019 年底，觉得它很适合刚入门 R 的人。我给原书提过几处修改建议，后来在致谢中看到了自己的名字，便有了动手翻译的念头。</p>
 <p>译文尽量保留原书的意思。如果我想到另一种做法，就把它放在正文后面，供读者对照。</p>
